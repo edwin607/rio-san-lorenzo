@@ -1,11 +1,11 @@
-# El agua es un derecho, no un negocio — Río San Lorenzo
+# Ríos en Peligro — atentar contra las venas de la Madre Tierra
 
-Micrositio de campaña (un solo archivo, ES/EN) sobre el caso del río San Lorenzo, TCO Turubó Este, San José de Chiquitos, Santa Cruz, Bolivia.
+Micrositio de campaña (un solo archivo, ES/EN): dos ríos de Bolivia, dos pueblos, una misma lucha.
 
-El 4 de diciembre de 2026, el Tribunal Agroambiental dejó sin efecto (Auto 222/2026) la Sentencia 06/2025 que ordenaba retirar las represas del río — única fuente de agua de las comunidades chiquitanas de la TCO Turubó Este. Diputados anunciaron juicio de responsabilidades contra la magistrada relatora.
+**Río 01 · San Lorenzo** (TCO Turubó Este, Santa Cruz): el Tribunal Agroambiental dejó sin efecto (Auto 222/2026) la Sentencia 06/2025 que ordenaba retirar las represas del único río de las comunidades chiquitanas.
 
-Single-file campaign microsite (Spanish/English) on the San Lorenzo River case in Bolivia. Zero external dependencies; fonts inlined. All claims sourced (El País, ANF, Radio Fides, Red Uno) — see the Fuentes section of the site.
+**Río 02 · Madre de Dios** (TIM II, Pando): 90–96% de las dragas auríferas operan ilegalmente y contaminan con mercurio; su defensor, Javier Fernández Tuno (CIPOAP), recibió amenazas de muerte (26 oct 2026). Precautoria SP-TAA 13/2025 en desacato.
+
+Single-file campaign microsite (Spanish/English). Zero external dependencies; fonts inlined. All claims sourced — see the Fuentes section. Posters: serie Ríos en Peligro (1080×1350).
 
 **Live:** https://edwin607.github.io/rio-san-lorenzo/ (tras activar GitHub Pages: Settings → Pages → Deploy from branch → main)
-
-Hechos y fuentes verificados al 14 dic 2026. Mapa ilustrativo: contorno de Bolivia vía Natural Earth.
